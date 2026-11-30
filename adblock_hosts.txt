@@ -63,7 +63,6 @@
 0.0.0.0 ad.leap.app
 0.0.0.0 ad.line-scdn.net
 0.0.0.0 ad.mail.ru
-0.0.0.0 ad.masteranime.tv
 0.0.0.0 ad.mediamixer.co.kr
 0.0.0.0 ad.mobiuspace.net
 0.0.0.0 ad.mojisead.co.kr
@@ -354,7 +353,6 @@
 0.0.0.0 astrsk.net
 0.0.0.0 asttoxa.ru
 0.0.0.0 athena.api.kwalee.com
-0.0.0.0 atom-ds.com
 0.0.0.0 atti.com
 0.0.0.0 audio-ads.spotify.com
 0.0.0.0 audiomob.com
@@ -578,7 +576,6 @@
 0.0.0.0 dm.toutiao.com
 0.0.0.0 dmads.dailymotion.com
 0.0.0.0 doathair.com
-0.0.0.0 dogsprotectedfeed.info
 0.0.0.0 dollphoin.site
 0.0.0.0 domnovrek.com
 0.0.0.0 doo6pwib3qngu.cloudfront.net
@@ -790,7 +787,6 @@
 0.0.0.0 live.hyprmx.com
 0.0.0.0 liveflirt.net
 0.0.0.0 lnk.news
-0.0.0.0 lnk.parts
 0.0.0.0 log-185a61e7.bendigobank.com.au
 0.0.0.0 log-2ffe60ee.westpac.com.au
 0.0.0.0 long.xxx
@@ -1081,7 +1077,6 @@
 0.0.0.0 sharethrough.com
 0.0.0.0 sheilaqeb.com
 0.0.0.0 shiyifacaisalzc.com
-0.0.0.0 short.pe
 0.0.0.0 showbiz.cz
 0.0.0.0 shrink-service.it
 0.0.0.0 sidearm-syndication.s3.amazonaws.com
@@ -1261,7 +1256,6 @@
 0.0.0.0 vod-mplayer.sooplive.com
 0.0.0.0 vserv.mobi
 0.0.0.0 vungle.com
-0.0.0.0 vuwomoby.pro
 0.0.0.0 w-profiling.cibc.com
 0.0.0.0 w-profiling.simplii.com
 0.0.0.0 w14s58toxo.su
