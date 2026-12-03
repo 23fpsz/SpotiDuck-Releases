@@ -540,7 +540,6 @@
 0.0.0.0 d276.ourmidland.com
 0.0.0.0 d2klx87bgzngce.cloudfront.net
 0.0.0.0 d2nrdy2pg3k168.cloudfront.net
-0.0.0.0 d2wpknqle9nuv8.cloudfront.net
 0.0.0.0 d32z5ni8t5127x.cloudfront.net
 0.0.0.0 d3hdbjtb1686tn.cloudfront.net
 0.0.0.0 d3t9nyds4ufoqz.cloudfront.net
@@ -584,7 +583,6 @@
 0.0.0.0 doublepimpads.com
 0.0.0.0 downloadshi.b-cdn.net
 0.0.0.0 downzoner.xyz
-0.0.0.0 drbbzzs.xyz
 0.0.0.0 drfdisvc.walmart.com
 0.0.0.0 dspunion.com
 0.0.0.0 dumedia.ru
@@ -619,7 +617,6 @@
 0.0.0.0 fc.lc
 0.0.0.0 featured.perfectionholic.com
 0.0.0.0 feet9.com
-0.0.0.0 fegortius.com
 0.0.0.0 fiksu.com
 0.0.0.0 filesenzu.com
 0.0.0.0 fingerhi.net
@@ -636,7 +633,6 @@
 0.0.0.0 frontier100-toutiao-lf.fqnovel.com
 0.0.0.0 fundingchoicesmessages.google.com
 0.0.0.0 fuse.forbes.com
-0.0.0.0 fxlcvd.icu
 0.0.0.0 fyber.com
 0.0.0.0 gadsme.com
 0.0.0.0 gallerieshub.com
@@ -645,7 +641,6 @@
 0.0.0.0 gdfp.gifshow.com
 0.0.0.0 gdl.i9dhjx.ru
 0.0.0.0 gdn.bigfishgames.com
-0.0.0.0 geede.info
 0.0.0.0 geegad.com
 0.0.0.0 geoloc.yospace.com
 0.0.0.0 get-link.xyz
@@ -659,7 +654,6 @@
 0.0.0.0 go.mobstitialtag.com
 0.0.0.0 go.vrvm.com
 0.0.0.0 goads2023.com
-0.0.0.0 goi08150kh.com
 0.0.0.0 goodnewsnetwork.org
 0.0.0.0 googleadservices.com
 0.0.0.0 googlesyndication.com
@@ -674,7 +668,6 @@
 0.0.0.0 gumgum.com
 0.0.0.0 gvt1.com
 0.0.0.0 gwrtdp-tn690bfadt.tclclouds.com
-0.0.0.0 gynax.com
 0.0.0.0 h-adashx.ut.taobao.com
 0.0.0.0 h353.ncadvertiser.com
 0.0.0.0 h5.isnssdk.com
@@ -683,18 +676,14 @@
 0.0.0.0 hb.rayjump.com
 0.0.0.0 heavy-r.com
 0.0.0.0 hellay.net
-0.0.0.0 heyzap.com
 0.0.0.0 hipercontas.com.br
 0.0.0.0 hitadsmedia.com
 0.0.0.0 hitcashtag.com
 0.0.0.0 holder.com.ua
-0.0.0.0 horsed44.com
 0.0.0.0 hotapi-va.isnssdk.com
 0.0.0.0 hotdeals360.com
 0.0.0.0 hotscope.tv
-0.0.0.0 houseads-prod.elasticbeanstalk.com
 0.0.0.0 houseads.ttpsdk.info
-0.0.0.0 hpfkvr.icu
 0.0.0.0 hprofits.com
 0.0.0.0 hrtya.com
 0.0.0.0 htlb.casalemedia.com
@@ -740,7 +729,6 @@
 0.0.0.0 inner-active.com
 0.0.0.0 inner-active.mobi
 0.0.0.0 innovid.com
-0.0.0.0 integral-marketing.com
 0.0.0.0 intellipopup.com
 0.0.0.0 intermarkets.net
 0.0.0.0 intowow.com
@@ -758,7 +746,6 @@
 0.0.0.0 js.allporncomic.com
 0.0.0.0 jssdk.rayjump.com
 0.0.0.0 justad.mobi
-0.0.0.0 jybsb9oyss.com
 0.0.0.0 karconsulting.us
 0.0.0.0 kataprius.com
 0.0.0.0 ketchapp.org
@@ -767,7 +754,6 @@
 0.0.0.0 kiosked.com
 0.0.0.0 kochava.com
 0.0.0.0 komoona.com
-0.0.0.0 krt.asycxtz.cn
 0.0.0.0 krutilka.net
 0.0.0.0 kvaedit.site
 0.0.0.0 kw0xlh4wig.com
@@ -780,12 +766,10 @@
 0.0.0.0 leadboltads.net
 0.0.0.0 leanplum.com
 0.0.0.0 lf-static.tiktokpangle-cdn-us.com
-0.0.0.0 lgvlbd.icu
 0.0.0.0 liftoff-creatives.io
 0.0.0.0 liftoff.io
 0.0.0.0 link-to.net
 0.0.0.0 live.hyprmx.com
-0.0.0.0 liveflirt.net
 0.0.0.0 lnk.news
 0.0.0.0 log-185a61e7.bendigobank.com.au
 0.0.0.0 log-2ffe60ee.westpac.com.au
@@ -803,7 +787,6 @@
 0.0.0.0 marketing.mangacopy.com
 0.0.0.0 maticooads.com
 0.0.0.0 matrix.dailyinnovation.biz
-0.0.0.0 maxesads.ru
 0.0.0.0 mblapi.ssl2.duapps.com
 0.0.0.0 mbn.com.ua
 0.0.0.0 mcds.dalyfeds.com
@@ -884,7 +867,6 @@
 0.0.0.0 nend.net
 0.0.0.0 nesolam.com
 0.0.0.0 net.rayjump.com
-0.0.0.0 netavenir.com
 0.0.0.0 netseer.com
 0.0.0.0 netshelter.net
 0.0.0.0 networksdk.ssacdn.com
@@ -915,7 +897,6 @@
 0.0.0.0 offerwall.yandex.net
 0.0.0.0 ogads-pa.clients6.google.com
 0.0.0.0 okean-qoj.com
-0.0.0.0 okloib88.com
 0.0.0.0 olacontent.schwab.com
 0.0.0.0 omny.fm
 0.0.0.0 omtrdc.net
@@ -952,16 +933,13 @@
 0.0.0.0 pasta.esfile.duapps.com
 0.0.0.0 pavoshare.com
 0.0.0.0 perf-events.cloud.unity3d.com
-0.0.0.0 perfotrack.com
 0.0.0.0 pf.intuit.com
 0.0.0.0 pflexads.com
 0.0.0.0 pgdt.gtimg.cn
 0.0.0.0 pglstatp-toutiao.com
 0.0.0.0 phluant.com
 0.0.0.0 pic-stash.com
-0.0.0.0 pithyiwgz.top
 0.0.0.0 pixel-static.spotify.com
-0.0.0.0 pixel.admobclick.com
 0.0.0.0 pixel.spotify.com
 0.0.0.0 playgap.b-cdn.net
 0.0.0.0 playhaven.com
@@ -977,7 +955,6 @@
 0.0.0.0 porngo.com
 0.0.0.0 pos.baidu.com
 0.0.0.0 postitial.com
-0.0.0.0 postut.cn
 0.0.0.0 poweredbyliquidfire.mobi
 0.0.0.0 powerlinks.com
 0.0.0.0 pr.comet.yahoo.com
@@ -995,7 +972,6 @@
 0.0.0.0 promotion.xmeye.net
 0.0.0.0 promotionad.nvcam.net
 0.0.0.0 protectsurf-a.akamaihd.net
-0.0.0.0 psaiceex.net
 0.0.0.0 pssvc.iqzone.com
 0.0.0.0 psvpromo.psvgamestudio.com
 0.0.0.0 pub.searchnova.net
@@ -1040,8 +1016,6 @@
 0.0.0.0 rtblab.net
 0.0.0.0 rugfrfji.win
 0.0.0.0 rule34.top
-0.0.0.0 rusexclips.com
-0.0.0.0 ruuaqkw.com
 0.0.0.0 s-adx.op-mobile.opera.com
 0.0.0.0 s-odx.oleads.com
 0.0.0.0 s.hisp.in
@@ -1075,7 +1049,6 @@
 0.0.0.0 share.notizie.it
 0.0.0.0 shareasale.com
 0.0.0.0 sharethrough.com
-0.0.0.0 sheilaqeb.com
 0.0.0.0 shiyifacaisalzc.com
 0.0.0.0 showbiz.cz
 0.0.0.0 shrink-service.it
@@ -1102,7 +1075,6 @@
 0.0.0.0 splash-ad.classting.com
 0.0.0.0 splash.appsgeyser.com
 0.0.0.0 splicky.com
-0.0.0.0 sports-streams-online.club
 0.0.0.0 springserve.com
 0.0.0.0 ssaimanifest.prod.boltdns.net
 0.0.0.0 sscefsol.com
@@ -1146,7 +1118,6 @@
 0.0.0.0 tapit.com
 0.0.0.0 tapjoy.com
 0.0.0.0 tapjoy.net
-0.0.0.0 tapone.jp
 0.0.0.0 tappx.com
 0.0.0.0 tapsell.ir
 0.0.0.0 tapsense.com
@@ -1168,7 +1139,6 @@
 0.0.0.0 tiktokpangle.us
 0.0.0.0 tilt.bankofamerica.com
 0.0.0.0 titanex.pro
-0.0.0.0 tiu6ij9yqn.com
 0.0.0.0 tivan.naver.com
 0.0.0.0 tizerclik.com
 0.0.0.0 tk0x1.com
@@ -1189,7 +1159,6 @@
 0.0.0.0 tnkfactory.com
 0.0.0.0 togothermany.com
 0.0.0.0 tonefuse.com
-0.0.0.0 tongqing2015.com
 0.0.0.0 toponadss.com
 0.0.0.0 tpbid.com
 0.0.0.0 tr.acobt.tech
@@ -1220,26 +1189,20 @@
 0.0.0.0 u652.myplainview.com
 0.0.0.0 u927.sfgate.com
 0.0.0.0 ucads.ucweb.com
-0.0.0.0 ufz.doesxyz.com
 0.0.0.0 uibjh29vqc.com
 0.0.0.0 uii.io
 0.0.0.0 ultra-rv.com
 0.0.0.0 ultraadserver.com
 0.0.0.0 umbel.com
-0.0.0.0 umphek.com
-0.0.0.0 unicume.com
 0.0.0.0 uniswaps.website
 0.0.0.0 united-infos.net
 0.0.0.0 unityads.unity3d.com
-0.0.0.0 up.ousabq.tech
 0.0.0.0 uppit.com
 0.0.0.0 upsight.com
 0.0.0.0 usekahuna.com
 0.0.0.0 usp1.baidu.com
-0.0.0.0 uydeqs9.xyz
 0.0.0.0 v.kidoz.net
 0.0.0.0 v16-ad.byteoversea.com
-0.0.0.0 v8b9c0x1z2.sai7348.xyz
 0.0.0.0 velti.com
 0.0.0.0 verifyconnection.org
 0.0.0.0 vervecoffees.com
@@ -1252,7 +1215,6 @@
 0.0.0.0 vidout.net
 0.0.0.0 vm5apis.com
 0.0.0.0 vmap.v.ad-generation.jp
-0.0.0.0 vniddlg.xyz
 0.0.0.0 vod-mplayer.sooplive.com
 0.0.0.0 vserv.mobi
 0.0.0.0 vungle.com
@@ -1279,7 +1241,6 @@
 0.0.0.0 wlct-three.de
 0.0.0.0 wordego.com
 0.0.0.0 world-claim.org
-0.0.0.0 wtraff.com
 0.0.0.0 wup-185a61e7.bendigobank.com.au
 0.0.0.0 wup-2ffe60ee.westpac.com.au
 0.0.0.0 www.adbert.com.tw
@@ -1305,7 +1266,6 @@
 0.0.0.0 youporn.com
 0.0.0.0 yourlustmedia.com
 0.0.0.0 yovoads.com
-0.0.0.0 yuhuads.com
 0.0.0.0 yusepjaelani.blogspot.com
 0.0.0.0 z211.yourconroenews.com
 0.0.0.0 z492.ctinsider.com
