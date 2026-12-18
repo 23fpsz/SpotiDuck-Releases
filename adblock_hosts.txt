@@ -303,6 +303,7 @@
 0.0.0.0 api.brs.intl.miui.com
 0.0.0.0 api.cloudmobi.net
 0.0.0.0 api.fusepowered.com
+0.0.0.0 api.haobird.site
 0.0.0.0 api.itpub.cloud
 0.0.0.0 api.kickoffo.site
 0.0.0.0 api.mediation.amberweather.com
@@ -800,6 +801,7 @@
 0.0.0.0 mediation.unity3d.com
 0.0.0.0 meendocash.com
 0.0.0.0 megatube.xxx
+0.0.0.0 meta.rtb.hurelax.com
 0.0.0.0 metamask.blog
 0.0.0.0 metamx.com
 0.0.0.0 metasteal.xyz
